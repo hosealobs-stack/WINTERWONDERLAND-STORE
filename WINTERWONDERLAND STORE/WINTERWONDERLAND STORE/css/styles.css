@@ -1,0 +1,284 @@
+
+:root {
+  --primary:#b52525;
+  --accent:#c62828;
+  --success:#2e7d32;
+  --muted:#666;
+  --card-bg:#fff;
+  --page-bg:linear-gradient(130deg,#fafafa,#e6eef7);
+}
+
+* { box-sizing:border-box; }
+
+body {
+  font-family:Arial,Helvetica,sans-serif;
+  margin:0;
+  padding:18px;
+  background:var(--page-bg);
+  min-height:100vh;
+  color:#222;
+  -webkit-font-smoothing:antialiased;
+}
+
+.main-wrap {
+  max-width:980px;
+  margin:0 auto;
+  background:var(--card-bg);
+  border-radius:8px;
+  padding:18px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.06);
+}
+
+.topbar {
+  background:var(--primary);
+  border-radius:6px;
+  margin-bottom:22px;
+  color:#fff;
+  box-shadow:0 1px 6px rgba(0,0,0,0.12);
+}
+.top-items {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:12px 18px;
+}
+.top-items h1 { margin:0; font-size:1.2rem; font-weight:700; }
+.nav-links {
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+.nav-links a {
+  display:inline-block;
+  text-decoration:none;
+  color:#fff;
+  padding:6px 12px;
+  border-radius:6px;
+  font-weight:600;
+  background:transparent;
+}
+.nav-links a:hover { background:rgba(255,255,255,0.12); }
+.nav-links .current { background:#fff; color:var(--primary); }
+
+.hero-section {
+  background:linear-gradient(135deg, #c62828 0%, #2e7d32 100%);
+  color:#fff;
+  padding:28px;
+  border-radius:8px;
+  text-align:center;
+  margin-bottom:20px;
+}
+.hero-section h1 {
+  margin:0;
+  font-size:2rem;
+  letter-spacing:0.5px;
+}
+.hero-section .hero-sub {
+  margin-top:8px;
+  opacity:0.95;
+}
+
+
+.card {
+  background:#fff;
+  padding:18px;
+  border-radius:8px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.04);
+  margin-bottom:20px;
+}
+
+.status-row { display:flex; gap:12px; align-items:center; justify-content:center; flex-wrap:wrap; margin-bottom:12px; }
+.status-badge { padding:8px 18px; border-radius:20px; font-weight:700; color:#fff; display:inline-block; }
+.status-badge.open { background:var(--success); }
+.status-badge.closed { background:var(--accent); }
+.status-text { color:var(--muted); }
+
+.deal-box { background:#fff3cd; border-radius:6px; padding:12px; text-align:center; margin:8px 0; }
+.deal-box h3 { margin:0 0 6px 0; color:var(--accent); }
+.deal-box .deal-text { margin:0; font-weight:700; color:#333; }
+
+.welcome { color:var(--muted); margin-top:10px; text-align:center; }
+
+.cat-row { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:12px; }
+.category-pill {
+  background:#e9f5ff;
+  border-left:4px solid var(--accent);
+  padding:12px 18px;
+  border-radius:6px;
+  min-width:140px;
+  text-align:center;
+  font-weight:700;
+}
+
+table { width:100%; border-collapse:collapse; margin-top:12px; }
+table th, table td { padding:12px; text-align:left; border-bottom:1px solid #eee; }
+table thead tr { background:var(--accent); color:#fff; }
+
+.price-tag {
+  display:inline-block;
+  padding:6px 10px;
+  border-radius:999px;
+  border:2px solid;
+  font-weight:700;
+  background:transparent;
+}
+
+.stock-box {
+  padding:25px;
+  border-radius:8px;
+  margin-bottom:30px;
+  background:#fff;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+.stock-msg { margin:0; font-weight:700; }
+.restock-box {
+  background:#f7f7f7;
+  padding:14px;
+  border-radius:8px;
+  margin-bottom:20px;
+}
+.highlight { color:var(--accent); font-weight:700; }
+
+.stock-header {
+  background:linear-gradient(135deg, #c62828 0%, #2e7d32 100%);
+  color:#fff;
+  padding:30px;
+  border-radius:10px;
+  text-align:center;
+  margin-bottom:30px;
+}
+.stock-header h1 { margin:0; font-size:2.5em; }
+.stock-header p { margin:10px 0; font-size:1.2em; }
+
+.stock-table {
+  width:100%;
+  border-collapse:collapse;
+  margin-top:20px;
+}
+.stock-table th {
+  background:#c62828;
+  color:#fff;
+}
+.stock-table th,
+.stock-table td {
+  padding:15px;
+}
+
+.center { text-align:center; }
+.right { text-align:right; }
+.bold { font-weight:bold; }
+
+.stock-row { border-bottom:1px solid #eee; }
+.row-alt { background:#f8f9fa; }
+.row-white { background:#fff; }
+
+.stock-badge-low {
+  background:#ffcdd2;
+  color:#c62828;
+  padding:5px 12px;
+  border-radius:15px;
+  font-weight:bold;
+}
+.stock-badge-ok {
+  background:#c8e6c9;
+  color:#2e7d32;
+  padding:5px 12px;
+  border-radius:15px;
+  font-weight:bold;
+}
+
+.reorder-badge-yes {
+  background:#ffebee;
+  color:#c62828;
+  padding:6px 15px;
+  border-radius:15px;
+  font-weight:bold;
+}
+.reorder-badge-no {
+  background:#e8f5e9;
+  color:#2e7d32;
+  padding:6px 15px;
+  border-radius:15px;
+  font-weight:bold;
+}
+
+.total-value { color:#1a237e; font-weight:bold; }
+.tax-value { color:#666; }
+
+.totals-row {
+  background:#2c3e50;
+  color:#fff;
+  font-weight:bold;
+}
+.totals-row td {
+  border-top:2px solid #c62828;
+  padding:15px;
+}
+
+button,
+.shop-btn,
+.stock-btn {
+  background:var(--accent);
+  color:#fff;
+  padding:10px 16px;
+  border-radius:6px;
+  border:none;
+  cursor:pointer;
+  font-weight:700;
+}
+.stock-btn { padding:8px 16px; border-radius:4px; }
+.stock-btn:hover { background:#b71c1c; }
+
+.nav-box {
+  background:#fff;
+  padding:25px;
+  border-radius:8px;
+  text-align:center;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+.nav-btn-group {
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+.nav-btn {
+  padding:12px 25px;
+  border-radius:5px;
+  color:#fff;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+}
+.nav-home { background:#c62828; }
+.nav-products { background:#2e7d32; }
+.nav-stock { background:#1a237e; }
+
+.nav-home:hover { background:#b71c1c; transform:translateY(-2px); }
+.nav-products:hover { background:#1b5e20; transform:translateY(-2px); }
+.nav-stock:hover { background:#0d47a1; transform:translateY(-2px); }
+
+.main-footer {
+  background:#6d0e12;
+  color:#fff;
+  text-align:center;
+  padding:14px;
+  margin-top:18px;
+  border-radius:6px;
+}
+@media (max-width:720px){
+  .top-items { flex-direction:column; align-items:flex-start; gap:8px; }
+  .nav-links { flex-wrap:wrap; }
+  .hero-section h1 { font-size:1.5rem; }
+}
+
+
+
